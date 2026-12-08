@@ -1,0 +1,25 @@
+{
+  "name": "mcp-wcag-accessibility-audit",
+  "version": "1.0.2",
+  "description": "MCP server for WCAG Accessibility Audit. Audit any website with axe-core in a real browser and get one row per domain: WCAG 2.0, 2.1, and 2.2 issues found by automated checks by severity, top failing rules, sample elements, a score, European Accessibility",
+  "mcpServers": {
+    "mcp-wcag-accessibility-audit": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-wcag-accessibility-audit"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${APIFY_TOKEN}"
+      }
+    }
+  },
+  "settings": [
+    {
+      "name": "APIFY_TOKEN",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "envVar": "APIFY_TOKEN",
+      "sensitive": true
+    }
+  ]
+}
